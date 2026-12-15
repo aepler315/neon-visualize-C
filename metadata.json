@@ -1,0 +1,6 @@
+{
+  "name": "Sonograph Lab",
+  "description": "An open-ended audio-visual discovery and experimentation laboratory strictly over mixed stereo audio features, with novel procedural mechanisms, a deterministic suite chemistry model, synthetic probe testing, and a strict JSONL quality ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
